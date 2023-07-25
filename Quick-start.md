@@ -1,7 +1,8 @@
 # Quick start
 ## Installing kiniDOS
 1. Download the latest version of kiniDOS
-2. Download FreeDOS https://freedos.org
+2. Download FreeDOS
+> https://freedos.org
 3. Flash the FreeDOS disk image
 > **NOTE: It's recommended to use a removable storage device, you will need a flash drive (USB/SD/TF/CF/whatever.) to start kiniDOS**
 4. Boot up the FreeDOS installer
