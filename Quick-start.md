@@ -8,7 +8,7 @@
 4. Boot up the FreeDOS installer
 5. After you install, unzip kiniDOS and copy it to the root of your bootable media
 6. On FreeDOS type `cd kini`, then `kin` to start kiniShell
-### Make kiniDOS start automaticaly
+## Make kiniDOS start automaticaly
 - On your FreeDOS propmt, type `edit C:\autoexec.bat`, then add `C:\KINI\kin.bat` to a new line on the file, and save it
 - Restart your computer to see the result.
 > If that didn't work, try checking for typos in the `autoexec.bat` file.
